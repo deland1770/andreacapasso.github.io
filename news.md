@@ -115,8 +115,9 @@ title: News
 }
 </style>
 
-  {% for item in site.data.news %}
-  <a href="{{ item.link | default: '#' }}" target="_blank" class="news-link-wrapper">
+  {% assign news_items = site.data.news | sort: "sort_date" | reverse %}
+  {% for item in news_items %}
+  <a href="{{ item.link | default: '#' }}"{% if item.link contains '://' %} target="_blank"{% endif %} class="news-link-wrapper">
     <div class="news-item">
       
       <!-- Text Content -->
