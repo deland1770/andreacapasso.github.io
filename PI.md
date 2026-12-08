@@ -68,7 +68,7 @@ title: PI
   <h1 style="margin-bottom:10px;">Andrea Capasso</h1>
 
   <p style="font-size:18px; margin:0;">
-    <strong>Research Scientist – Principal Investigator</strong>
+    <strong>Research Scientist (Tenured) – Principal Investigator</strong>
   </p>
 
   <p style="font-size:18px; margin:0;">
@@ -113,8 +113,8 @@ title: PI
 <hr style="margin-bottom:20px;">
 
 <div class="pi-grid-exp">
-  <div>INL / Staff Researcher (tenured) / Research Scientist – Principal Investigator</div>
-  <div style="font-weight:bold;">Jul 2024 – present</div>
+  <div>INL / Principal Investigator</div>
+  <div style="font-weight:bold;">Nov 2020 – present</div>
 
   <div>INL / Head of Laboratory, 2D Crystal Fab</div>
   <div style="font-weight:bold;">Jun 2025 – present</div>
@@ -136,9 +136,6 @@ title: PI
 <hr style="margin-bottom:20px;">
 
 <div class="pi-grid-exp">
-  <div>INL / Principal Investigator</div>
-  <div style="font-weight:bold;">Nov 2020 – Jun 2024</div>
-
   <div>INL / Marie Skłodowska-Curie Fellow</div>
   <div style="font-weight:bold;">Nov 2018 – Oct 2020</div>
 
