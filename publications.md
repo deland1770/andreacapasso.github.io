@@ -47,50 +47,48 @@ title: Publications
   <h4><b>Under Review</b></h4>
   <!-- Under review list starts at 1 and counts up -->
   <ol class="pub-list-under-review">
-    <li>M. Trevisani, A. Robles-Fernández, V. Lopes, H.T. Semini, V.E. Neubrand, M.R. Sepúlveda, P. Sánchez-Moreno, Y. Shin, D. Moon, G.H. Lee, F. Benfenati, M. Bramini, V. Castagnola, A. Capasso, <em>“Biocompatible hydrogenated graphene interfaces promote axonal regeneration”</em>. Small Structures</li>
-    <li>S.S. Nemala, V. Lopes, P.D. Silva, R.S. Sampaio, S. Lauciello, R. Brescia, M.F. Montemor, H.J. Salavagione, A. Capasso, <em>“Textile supercapacitors with nanocarbon–elastomer composite electrodes”</em>. Diamond and Related Materials</li>
-    <li>J. Cunha, S.S. Nemala, H. Yin, I. Çaha, V. Lopes, G. De Bellis, P. Ferreira, A. Capasso, <em>"All-Nanocarbon Anodes with Fluorine-Free Formulation for Lithium-Ion Batteries"</em>. Carbon</li>
+    <li>S.S. Nemala, V. Lopes, P.D. Silva, R.S. Sampaio, S. Lauciello, R. Brescia, M.F. Montemor, H.J. Salavagione, A. Capasso, <em>“Textile supercapacitors with nanocarbon–elastomer composite electrodes”</em>. Materials Today Communications (submitted). Preprint: <a href="https://doi.org/10.2139/ssrn.6710211" target="_blank">SSRN</a></li>
+    <li>J. Cunha, S.S. Nemala, H. Yin, I. Çaha, V. Lopes, G. De Bellis, P. Ferreira, A. Capasso, <em>"A Cyrene/Gum Arabic Route to NMP-Free and Fluorine-Free Graphene Anodes for Lithium-Ion Batteries"</em>. Green Chemistry (submitted). Preprint: <a href="https://doi.org/10.2139/ssrn.7102055" target="_blank">SSRN</a></li>
   </ol>
   <!-- Main publication list starts at total count and counts down -->
   <ol class="pub-list-main" reversed>
 
   <h4><b>2026</b></h4>
-    <li>V. Lopes, Y. Bae, G. Araújo, A. Schulman, T. Abreu, A. Capasso, <em>"Electrochemical metallization memristors: From bulk to 2D materials"</em>, Advanced Functional Materials (Accepted).</li>
-    <li>N. Singh, S. S. Nemala, S. Raza, Z. Mao, C. Wang, P. Manasa, A. Capasso, Z. Wang, L. Shen, <em>“Multifunctional superhydrophobic TiB2@ Ag composite-based fabric with broadband solar absorption for efficient anti-icing and photothermal de-icing”</em>. Chemical Engineering Journal 539 (2026), 177047</li>
+    <li>M. Trevisani, A. Robles-Fernández, V. Lopes, H.T. Semini, V.E. Neubrand, M.R. Sepúlveda, A.I. Sánchez-Castillo, P. Sánchez-Moreno, Y. Shin, D. Moon, G.H. Lee, F. Benfenati, M. Bramini, V. Castagnola, A. Capasso, <em>“Biocompatible hydrogenated graphene interfaces promote axonal regeneration”</em>. Small Structures 7 (7) (2026), e70536.</li>
+    <li>V. Lopes, Y. Bae, G. Araújo, A. Schulman, T. Abreu, A. Capasso, <em>"Electrochemical metallization memristors: From bulk to 2D materials"</em>, Advanced Functional Materials 36 (79) (2026), e76117.</li>
+    <li>N. Singh, S. S. Nemala, S. Raza, Z. Mao, C. Wang, P. Manasa, A. Capasso, Z. Wang, L. Shen, <em>“Multifunctional superhydrophobic TiB<sub>2</sub>@Ag composite-based fabric with broadband solar absorption for efficient anti-icing and photothermal de-icing”</em>. Chemical Engineering Journal 539 (2026), 177047</li>
     <li>C. Grazianetti, L. Camilli, A. Capasso, J. Caridad, C. Martella, <em>“2D Materials Beyond Graphene”</em>. physica status solidi RRL 20 (3) (2026), e70138</li>
     <li>B. Silva, S.S. Nemala, S. Kaushik, P.D. Silva, L. Saini, M.B. Santos, B. Espiña, S. Marras, L.H. Yeh, G. Kalon, A. Capasso, <em>"Sustainable MXene membranes for ion sieving and antibacterial water purification"</em>, Journal of Membrane Science 747 (2026) 125298.</li>
+    <li>G. Araújo, V.C.A. Ficca, V. Lopes, E. Placidi, A. Capasso, <em>"Interface Engineering of Chemical Vapor‐Deposited 2D MoSe<sub>2</sub>"</em>, physica status solidi RRL 20 (7) (2026), e202500124.</li>
+    <li>Beatriz Silva, INL and University of Minho, <em>"Graphene-based membranes for nanofiltration"</em>, MSc thesis, completed. Supervisors: Andrea Capasso, Pedro Alpuim (UM).</li>
+    <li>Pedro Diogo Gonçalves Silva, INL and University of Minho (UM), <em>"2D-material-based membranes for water treatment and osmotic power generation"</em>. MSc thesis, completed. Supervisors: Andrea Capasso, Pedro Alpuim (UM).</li>
 
   <h4><b>2025</b></h4>
-    <li>G. Moreira, B. Silva, T. Abreu, S.S. Nemala, P. Alpuim, C. Rodrigues, S. Abalde-Cela, M. Xavier, F. De Boni, M. Prato, A. Capasso, <em>"Substrate-dependent fluorination of graphene for advanced biointerfaces"</em>, ACS Applied Materials and Interfaces 17 (43) (2025) 59934–59944.</li>
-    <li>S.S. Nemala, B. Bernardino, R.M.R. Pinto, V. Lopes, P. Alpuim, I. Çaha, E. Sotgiu, M.A. Gómez-Fatou, J.F. Vega, H.J. Salavagione, A. Capasso, <em>"Electrically conductive nanocarbon/elastomer composite inks for flexible and wearable strain sensing"</em>, Small (2025), e2406844.</li>
-    <li>D. Biswabhusan, S.N. Paltasingh, C. Naman, S.S. Nemala, R. Aparna, S. Kaushik, A. Capasso, S. Kumar Nayak, L.H. Yeh, G. Kalon, <em>"Interaction-Driven Giant Electrostatic Modulation of Ion Permeation in Atomically Small Capillaries"</em>, Nature Communications 16 (1) (2025) 8542.</li>
-    <li>G. Araújo, V.C.A. Ficca, V. Lopes, E. Placidi, A. Capasso, <em>"Interface Engineering of Chemical Vapor‐Deposited 2D MoSe2"</em>, physica status solidi RRL, (2025) 2500124.</li>
+    <li>G. Moreira, B. Silva, T. Abreu, S.S. Nemala, P. Alpuim, C. Rodrigues, S. Abalde-Cela, M. Xavier, F. De Boni, M. Prato, A. Capasso, <em>"Substrate-mediated fluorination of graphene directs biointerface chemistry and cellular interactions"</em>, ACS Applied Materials and Interfaces 17 (43) (2025) 59934–59944.</li>
+    <li>S.S. Nemala, B. Bernardino, R.M.R. Pinto, V. Lopes, P. Alpuim, I. Çaha, E. Sotgiu, M.A. Gómez-Fatou, J.F. Vega, H.J. Salavagione, A. Capasso, <em>"Electrically conductive nanocarbon/elastomer composite inks for flexible and wearable strain sensing"</em>, Small 21 (50) (2025), e06844.</li>
+    <li>D. Biswabhusan, Y. Noh, S.N. Paltasingh, C. Naman, S.S. Nemala, R. Aparna, S. Kaushik, A. Capasso, S. Kumar Nayak, L.H. Yeh, G. Kalon, <em>"Interaction-Driven Giant Electrostatic Modulation of Ion Permeation in Atomically Small Capillaries"</em>, Nature Communications 16 (1) (2025) 8542.</li>
     <li>L. Hernández-Cubas, P. Sánchez-Moreno, A. Capasso, M. Lopez-Lopez, A. Moltó-Ramírez, N. Rodríguez, M. Bramini, C. Moraila-Martínez, <em>"Laser-Induced Graphene Interfaces with Controlled Electrical Conductivity, Topography and Wettability for Biomedical Applications"</em>. ACS Applied Nano Materials 8 (51) (2025), 24610-24622.</li>
     <li>V. Lopes, T. Abreu, M. Abrantes, S.S. Nemala, F. De Boni, M. Prato, P. Alpuim, A. Capasso, <em>"Graphene-based glucose sensors with an attomolar limit of detection"</em>. J. Am. Chem. Soc. 147 (2025) 13059–13070.</li>
     <li>S. Kaushik, L. Saini, S.S. Nemala, A. Capasso, L.H. Yeh, G. Kalon, <em>"Can structure influence hydrovoltaic energy generation? Insights from metallic 1T' and semiconducting 2H phases of MoS2"</em>. Nanoscale 17 (2025), 3451-3459.</li>
     <li>Iago Moskowich Nogueira, INL and The University of A Coruña, <em>"2D material-based memristors as interfaces for neuronal populations"</em>, Investigation Project, completed. Supervisor: Andrea Capasso.</li>
 
   <h4><b>2024</b></h4>
-    <li>R. Banavath, S.S. Nemala, R. Srivastava, A. Capasso, P. Bhargava, <em>"Hybrid Graphene Nanoflakes for Simultaneous Multianalyte Detection via Electrochemical Sensing"</em>. Diamond and related materials 149 (2024), 111511.</li>
-    <li>S.S. Nemala, J. Fernandes, G. Araujo, F. Cerqueira, E. Placidi, S. Marras, P. Alpuim, A.R. Ribeiro, F. Lebre, A. Capasso, <em>"Eco-Friendly Production of 2D Ti3C2Tx MXene and Cytotoxicity Mitigation Toward Biomedical Applications"</em>. Adv. Mater. Interfaces (2024), 2400203.</li>
+    <li>R. Banavath, S.S. Nemala, R. Srivastava, A. Rubino, A. Capasso, P. Bhargava, <em>"Hybrid graphene nanoflakes for electrochemical sensing with multianalyte detection capability"</em>. Diamond and related materials 149 (2024), 111511.</li>
+    <li>S.S. Nemala, G. Araujo, J. Fernandes, F. Cerqueira, P. Alpuim, A.R. Ribeiro, F. Lebre, E. Alfaro-Moreno, E. Placidi, S. Marras, A. Capasso, <em>"Eco-Friendly Production of 2D Ti<sub>3</sub>C<sub>2</sub>T<sub>x</sub> MXene and Cytotoxicity Mitigation Toward Biomedical Applications"</em>. Adv. Mater. Interfaces 11 (24) (2024), 2400203.</li>
     <li>S.S. Nemala, J. Fernandes, J. Rodrigues, V. Lopes, R.M.R. Pinto, K.B. Vinayakumar, E. Placidi, G. De Bellis, P. Alpuim, R.S. Sampaio, M.F. Montemor, A. Capasso, <em>"Sustainable graphene production for solution-processed micro-supercapacitors and multipurpose flexible electronics"</em>. Nano Energy 127 (2024) 109781.</li>
     <li>G. Faggio, G.G. Politano, N. Lisi, A. Capasso, G. Messina, <em>"The structure of chemical vapor deposited graphene substrates for graphene-enhanced Raman spectroscopy"</em>. Journal of Physics: Condensed Matter 36 (2024), 195303.</li>
     <li>V. Lopes, G. Moreira, M. Bramini, A. Capasso, <em>"The potential of graphene coatings as neural interfaces"</em>. Nanoscale Horizons 9 (2024), 384-406.</li>
-    <li>Pedro Diogo Gonçalves Silva, INL and University of Minho (UM), <em>"2D-material-based membranes for water treatment and osmotic power generation"</em>. MSc thesis, starting. Supervisors: Andrea Capasso, Pedro Alpuim (UM).</li>
+    <li>J. Fernandes, J. Grzonka, G. Araújo, A. Schulman, V. Silva, J. Rodrigues, J. Santos, O. Bondarchuk, P. Ferreira, P. Alpuim, A. Capasso, <em>"Bipolar Resistive Switching in 2D MoSe<sub>2</sub> Grown by Atmospheric Pressure Chemical Vapor Deposition"</em>. ACS Applied Materials and Interfaces 16 (1) (2024), 1767–1778.</li>
     <li>Unai Alvarez Suarez, INL and The University of A Coruña, <em>"Hybrid interface between memristors and neuronal networks"</em>, Investigation Project, completed. Supervisor: Andrea Capasso.</li>
-    <li>Nuno Silva, INL and University of Minho (UM), <em>"Textile based electrodes for electrochemical capacitors"</em>, MSc thesis, ongoing. Supervisors: Andrea Capasso, Antonio Paleo (UM).</li>
 
   <h4><b>2023</b></h4>
-    <li>J. Fernandes, J. Grzonka, G. Araújo, A. Schulman, V. Silva, J. Rodrigues, J. Santos, O. Bondarchuk, P. Ferreira, P. Alpuim, A. Capasso, <em>"Bipolar Resistive Switching in 2D MoSe2 Grown by Atmospheric Pressure Chemical Vapor Deposition"</em>. ACS Applied Materials and Interfaces 16 (2024), 1767.</li>
     <li>M.J. Kim, G. Moreira, N. Lisi, N. Kim, W. Shim., G.H. Lee, A. Capasso, <em>"Solvent-free transfer of monolayer graphene with recrystallized cyclododecane"</em>. Applied Physics Letters 123 (2023), 211602.</li>
-    <li>E. Napolitani, M. Perego, A. Capasso, J. McCallum, <em>"Doping at the Nanoscale: New Challenges and Advanced Applications"</em>, Materials Science in Semiconductor Processing 167 (2023), 107755.</li>
+    <li>E. Napolitani, M. Perego, A. Capasso, J. McCallum, <em>"E-MRS Fall Meeting 2022 Symposium L ‘Doping at the Nanoscale: New Challenges and Advanced Applications’"</em>, Materials Science in Semiconductor Processing 167 (2023), 107755.</li>
     <li>R.M. Pinto, S.S. Nemala, M. Faraji, J. Fernandes, C. Ponte, G. De Bellis, A. Retolaza, K.B. Vinayakumar, A. Capasso, <em>"Material jetting of carbon nano onions for printed electronics"</em>. Nanotechnology 34 (2023), 365710.</li>
-    <li>S.S. Nemala, J. Fernandes, M.B. Santos, B. Espiña, P. Alpuim, A.G. Díez, S. Lanceros-Mendez, L. Saini, S. Kaushik, G. Kalon, A. Capasso, <em>"Stable graphene membranes for selective ion transport and emerging contaminants removal in water"</em>. Advanced Functional Materials (2023), 2214889.</li>
+    <li>S.S. Nemala, J. Fernandes, M.B. Santos, B. Espiña, P. Alpuim, A.G. Díez, S. Lanceros-Mendez, L. Saini, S. Kaushik, G. Kalon, A. Capasso, <em>"Stable graphene membranes for selective ion transport and emerging contaminants removal in water"</em>. Advanced Functional Materials 33 (23) (2023), 2214889.</li>
     <li>B. Ricciardi, B. Mecheri, W. Silva Freitas, V.C.A. Ficca, E. Placidi, I. Gatto, A. Carbone, A. Capasso, Alessandra D'Epifanio, <em>"Porous Iron-Nitrogen-Carbon electrocatalysts for Anion Exchange Membrane Fuel Cells"</em>. ChemElectroChem 10 (2023), e202201115.</li>
     <li>M. Dieng, S.S. Nemala, P. Ni, I. Florea, P. Alpuim, A. Capasso, A. Yassar, F.Z. Bouanis, <em>"Solution-Processed Functionalized Graphene Film Prepared by Vacuum Filtration for Flexible NO2 Sensors"</em>. Sensors 23 (2023), 1831.</li>
     <li>Tiago Abreu, INL and University of Minho, <em>"Next-generation graphene-based biotechnologies"</em>, MSc thesis, completed. Supervisors: Andrea Capasso, Pedro Alpuim (UM).</li>
-    <li>Beatriz Silva, INL and University of Minho, <em>"Graphene-based membranes for nanofiltration"</em>, MSc thesis, ongoing. Supervisors: Andrea Capasso, Pedro Alpuim (UM).</li>
-    <li>Mariem Messada, INL and University of Minho, <em>"Nanomaterial composites for supercapacitors"</em>, PhD thesis, ongoing (collaborative support to the project @ INL). Supervisors: Andrea Capasso, Antonio Paleo (UM).</li>
 
   <h4><b>2022</b></h4>
     <li>C.D. Liao, A. Capasso, T. Queirós, T. Domingues, F. Cerqueira, N. Nicoara, J. Borme, P. Freitas, P. Alpuim, <em>"Optimizing PMMA solutions to suppress contamination in the transfer of CVD graphene for batch production"</em>, Beilstein J. Nanotechnol. 13 (2022), 796-806.</li>
@@ -118,13 +116,13 @@ title: Publications
     <li>G. Faggio, G. Messina, C. Lofaro, N. Lisi, A. Capasso, <em>"Recent Advancements on the CVD of Graphene on Copper from Ethanol Vapor"</em>. C - Journal of Carbon Research 6 (2020), 14.</li>
     <li>M.I. Ortiz-Torres, M. Fernández-Niño, J.C. Cruz, A. Capasso, F. Matteocci, E.J. Patiño, Y. Hernández, A.F. González Barrios, <em>"Rational Design of Photo-Electrochemical Hybrid Devices Based on Graphene and Chlamydomonas reinhardtii Light-Harvesting Proteins"</em>. Scientific Reports 10 (2020), 1-11.</li>
     <li>S. Kang, D. Lee, J.H. Kim, A. Capasso, H.S. Kang, C. Lee, G.H. Lee, <em>"Two-dimensional Materials for Electronic and Optoelectronic Applications: Potential and Challenge"</em>, 2D Materials 7 (2020), 022003.</li>
-    <li>João Fernandes, INL and University of Minho, <em>"Large-scale, controlled growth of two-dimensional materials by chemical"</em>, MSc thesis, completed. Supervisors: Andrea Capasso, Pedro Alpuim (UM).</li>
+    <li>João Fernandes, INL and University of Minho, <em>"Large-scale, controlled growth of two-dimensional materials by Chemical Vapor Deposition"</em>, MSc thesis, completed. Supervisors: Andrea Capasso, Pedro Alpuim (UM).</li>
 
   <h4><b>2019</b></h4>
     <li>M. Kim, J.H. Jeong, J.Y. Lee, A. Capasso, F. Bonaccorso, S.H. Kang, Y.K. Lee, G.H. Lee, <em>"Highly Conducting and Mechanically Strong Graphene-PLA Composites for 3D Printing"</em>. ACS Applied Materials and Interfaces 11 (2019), 11841-11848.</li>
     <li>A. Capasso, S. Bellani, A.L. Palma, L. Najafi, A.E. Del Rio, N. Curreli, L. Cinà, V. Miseikis, C. Coletti, G.Calogero, V. Pellegrini, A. Di Carlo, F. Bonaccorso, <em>"CVD-graphene/graphene flakes dual-films as advanced semi-transparent counter electrodes in DSSCs"</em>, 2D Materials 6 (2019), 035007.</li>
     <li>G. Faggio, A. Gnisci, G. Messina, N. Lisi, A. Capasso, G.H. Lee, A. Armano, A. Sciortino, F. Messina, M. Cannas, F.M. Gelardi, E. Schilirò, F. Giannazzo, S. Agnello, <em>"Carbon Dots Dispersed on Graphene/SiO2/Si: a Morphological Study"</em>. Phys. Status Solidi A (2019), 1800559.</li>
-    <li>João Santos, INL and Istituto Superior Tecnico (IST) Lisbon, <em>"Optimization of CVD growth conditions of atomically thin MoSe2 as photoresponsive material"</em>, MSc thesis, completed. Supervisors: Andrea Capasso, Susana Freitas (IST).</li>
+    <li>João Santos, INL and Instituto Superior Técnico (IST) Lisbon, <em>"Optimization of CVD growth conditions of atomically thin MoSe2 as photoresponsive material"</em>, MSc thesis, completed. Supervisors: Andrea Capasso, Susana Freitas (IST).</li>
 
   <h4><b>2018</b></h4>
     <li>A. Gnisci, G. Faggio, L. Lancellotti, G. Messina, R. Carotenuto, E. Bobeico, P. Delli Veneri, A. Capasso, T. Dikonimos, N. Lisi, <em>"Role of Graphene-Based Derivative as Interfacial Layer in Graphene/n-Si Schottky Barrier Solar Cells"</em>. Phys. Status Solidi A (2018), 1800555.</li>
