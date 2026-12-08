@@ -161,20 +161,20 @@ title: Members
 
 <br><br>
 
-<h2 id="Graduate" style="text-align: center;">Graduate</h2>
+<h2 id="Graduate" style="text-align: center;">Graduate students</h2>
 <br>
 
 <div class="people-grid-2">
   <div class="person-card person-card-md">
     <img src="images/Vicente.jpg" alt="Vicente Lopes">
     <h4><b>Vicente Lopes</b></h4>
-    <p class="small-text">Ph.D. Course</p>
+    <p class="small-text">PhD student</p>
   </div>
 
   <div class="person-card person-card-md">
     <img src="images/Gabriel.jpg" alt="Gabriel Barbosa">
     <h4><b>Gabriel Barbosa</b></h4>
-    <p class="small-text">Masters Course</p>
+    <p class="small-text">Master's student</p>
   </div>
 </div>
 
