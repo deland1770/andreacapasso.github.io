@@ -128,15 +128,15 @@ title: 2D Crystal Fab
   <!-- LEFT: SLIDESHOW CONTAINER -->
   <div class="slideshow-container">
     <div class="mySlides fade">
-      <img src="images/2Dfab.png" alt="Photo 1" onclick="openLightbox(this.src)">
+      <img src="images/2Dfab.png" alt="CVD furnaces and researchers at work in the 2D Crystal Fab laboratory" onclick="openLightbox(this.src)">
     </div>
 
     <div class="mySlides fade">
-      <img src="images/LLIC.png" alt="Photo 2" onclick="openLightbox(this.src)">
+      <img src="images/LLIC.png" alt="Scanning electron micrograph of a film of 2D material flakes" onclick="openLightbox(this.src)">
     </div>
 
     <div class="mySlides fade">
-      <img src="images/Vertical+Lateral_ECM.png" alt="Photo 3" onclick="openLightbox(this.src)">
+      <img src="images/Vertical+Lateral_ECM.png" alt="Illustrations of vertical and lateral memristors based on layered 2D materials" onclick="openLightbox(this.src)">
     </div>
   </div>
 

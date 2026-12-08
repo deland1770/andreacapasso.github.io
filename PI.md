@@ -93,7 +93,7 @@ title: PI
   <br>
   <a href="mailto:andrea.capasso@inl.int">andrea.capasso@inl.int</a> |
   <a href="https://scholar.google.com/citations?user=lSos5ssAAAAJ&hl=pt-PT&oi=ao" target="_blank">Google Scholar</a> |
-  <a href="https://orcid.org/0000-0003-0299-6764" target="_blank">Orcid</a> |
+  <a href="https://orcid.org/0000-0003-0299-6764" target="_blank">ORCID</a> |
   <a href="https://inl.int/community/andrea-capasso/" target="_blank">inl.int</a>
 
 </div>
@@ -157,16 +157,16 @@ title: PI
 
 <ul class="pi-publications" style="padding-left: 20px;">
   <li>
-    “Stable Graphene Membranes for Selective Ion Transport and Emerging Contaminants Removal in Water” <em>Advanced Functional Materials</em> (2023) 
+    “<a href="https://doi.org/10.1002/adfm.202214889" target="_blank">Stable Graphene Membranes for Selective Ion Transport and Emerging Contaminants Removal in Water</a>” <em>Advanced Functional Materials</em> (2023) 
   </li>
   <li>
-    “Bipolar Resistive Switching in 2D MoSe2 Grown by Atmospheric Pressure Chemical Vapor Deposition” <em>ACS Applied Materials & Interfaces</em> (2024)
+    “<a href="https://doi.org/10.1021/acsami.3c14215" target="_blank">Bipolar Resistive Switching in 2D MoSe<sub>2</sub> Grown by Atmospheric Pressure Chemical Vapor Deposition</a>” <em>ACS Applied Materials & Interfaces</em> (2024)
   </li>
   <li>
-    “Sustainable MXene Membranes for Ion Sieving and Antibacterial Water Purification” <em>Journal of Membrane Science</em> (2026)
+    “<a href="https://doi.org/10.1016/j.memsci.2026.125298" target="_blank">Sustainable MXene Membranes for Ion Sieving and Antibacterial Water Purification</a>” <em>Journal of Membrane Science</em> (2026)
   </li>
   <li>
-    “Multifunctional Superhydrophobic TiB2@Ag Composite-Based Fabric with Broadband Solar Absorption for Efficient Anti-Icing and Photothermal De-Icing” <em>Chemical Engineering Journal</em> (2026) 
+    “<a href="https://doi.org/10.1016/j.cej.2026.177047" target="_blank">Multifunctional Superhydrophobic TiB<sub>2</sub>@Ag Composite-Based Fabric with Broadband Solar Absorption for Efficient Anti-Icing and Photothermal De-Icing</a>” <em>Chemical Engineering Journal</em> (2026) 
   </li>
 </ul>
 

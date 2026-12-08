@@ -42,11 +42,11 @@ The 2D Crystal Fab works across the full stack of two-dimensional (2D) materials
 
 
 
-<img src="images/Research.png" alt="2D crystal production">
+<img src="images/Research.png" alt="Overview of the group's 2D material technologies: CVD and liquid-phase exfoliation routes feeding neuromorphic devices, sensing, energy storage, wearable electronics and environmental applications">
 
 <h2>2D crystal production</h2>
 <hr>
-<img src="images/website_production .png">
+<img src="images/website_production .png" alt="CVD growth and transfer of MoSe2, Cyrene-assisted exfoliation of graphite, and TEM images and dispersions of graphene, TiB2 and MXene flakes">
 <p>
 We develop complementary routes to produce 2D materials in forms compatible with both electronic devices and membrane technologies. On the thin-film side, we use chemical vapor deposition (CVD) and are preparing metal–organic CVD (MOCVD) processes to grow wafer-scale 2D crystals and heterostructures with controlled thickness, grain structure, and doping. These films feed directly into our work on graphene-based transistors, memristors, and hybrid interfaces.
 </p>
@@ -57,7 +57,7 @@ In parallel, we employ liquid-phase exfoliation (LPE) to generate inks and lamin
 
 <h2>Neuromorphic devices and hybrid memory interfaces</h2>
 <hr>
-<img src="images/NEUROMORPHIC WEBSITE.png">
+<img src="images/NEUROMORPHIC WEBSITE.png" alt="Vertical and lateral MoSe2 memristors: substrate roughness, device layouts, cross-sectional TEM of Cu/MoSe2/Au stacks and current–voltage switching curves">
 
 <p>
 We work on neuromorphic hardware that combines 2D materials (i.e., transition metal dichalcogenides, hexagonal boron nitride) with memristive elements to emulate synaptic plasticity and circuit-level dynamics. Our ongoing efforts involve exploring different architectures (lateral, vertical, and heterostructures) and different 2D material production techniques (CVD, electrochemical exfoliation) to finely tune the performance metrics of the devices and to achieve reproducible technology with low device-to-device variability.
@@ -70,9 +70,9 @@ At the device level, we investigate how 2D channels, interfaces, and defects inf
 
 <h2>Sensing and bioelectronic interfaces</h2>
 <hr>
-<img src="images/SENSING AND BIOELECTRONICS WEBSITE.png">
+<img src="images/SENSING AND BIOELECTRONICS WEBSITE.png" alt="Glucose sensing with functionalized graphene field-effect transistors, and printed nanocarbon composites for radial pulse and strain sensing">
 <p>
-We develop graphene field-effect transistor (GFET) platforms and related 2D devices for chemical and biological sensing. Our work links surface chemistry, Debye screening, and device geometry to sensitivity and selectivity, enabling real-time detection of ions, biomolecules, and environmental contaminants. Our pivotal work on the ultrasensitive and selective detection of glucose at a record limit of detection paves the way for next-generation, non-invasive glucose monitoring approaches for diabetic patients. Microfluidic integration allows controlled delivery of analytes and multiplexed measurements on the same chip.
+We develop graphene field-effect transistor (GFET) platforms and related 2D devices for chemical and biological sensing. Our work links surface chemistry, Debye screening, and device geometry to sensitivity and selectivity, enabling real-time detection of ions, biomolecules, and environmental contaminants. Our graphene field-effect sensors <a href="https://doi.org/10.1021/jacs.5c03552" target="_blank">detected glucose down to 1 aM</a> under the reported test conditions, and we are exploring their use in non-invasive sensing. Microfluidic integration allows controlled delivery of analytes and multiplexed measurements on the same chip.
 </p>
 
 <p>
@@ -85,7 +85,7 @@ Additionally, our group focuses on strain sensing through flexible and wearable 
 
 <h2>Nanofiltration membranes and blue energy</h2>
 <hr>
-<img src="images/MEMBRANES_WEBSITE.png">
+<img src="images/MEMBRANES_WEBSITE.png" alt="Graphene and MXene membranes for water purification: membrane photographs, cross-sectional SEM images and ion mobility ratios">
 
 <p>
 We design nanofiltration membranes based on stacked graphene and MXene flakes, where ion transport is governed by sub-nanometre interlayer spacing and surface charge. By engineering flake morphology, functional groups, and support choice, we target high water permeance, sharp ion sieving, and resistance to fouling for desalination and water purification.
