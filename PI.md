@@ -109,35 +109,46 @@ title: PI
   <div>University of Roma Tre / Electronic Engineering</div>
 </div>
 
-<h2 style="text-align:left; margin-top:30px;">Professional Experience</h2>
+<h2 style="text-align:left; margin-top:30px;">Current Positions</h2>
 <hr style="margin-bottom:20px;">
 
 <div class="pi-grid-exp">
+  <div>INL / Staff Researcher (tenured) / Research Scientist – Principal Investigator</div>
+  <div style="font-weight:bold;">Jul 2024 – present</div>
+
   <div>INL / Head of Laboratory, 2D Crystal Fab</div>
-  <div style="font-weight:bold;">2025 – present</div>
+  <div style="font-weight:bold;">Jun 2025 – present</div>
 
   <div>INL / Coordinator, Transversal Line on Advanced Materials</div>
+  <div style="font-weight:bold;">Jan 2025 – present</div>
+
+  <div>IAM-I / Co-Lead, Working Group 4 – Electronics</div>
+  <div style="font-weight:bold;">Jun 2025 – present</div>
+
+  <div>Diamond and Related Materials (Elsevier) / Editor</div>
+  <div style="font-weight:bold;">Jan 2026 – present</div>
+
+  <div>University of Minho / Guest Lecturer</div>
   <div style="font-weight:bold;">2024 – present</div>
+</div>
 
-  <div>INL / Tenured Research Scientist – Principal Investigator</div>
-  <div style="font-weight:bold;">2020 – 2024</div>
+<h2 style="text-align:left; margin-top:30px;">Previous Positions</h2>
+<hr style="margin-bottom:20px;">
 
-  <div>INL / Staff Researcher – Principal Investigator, GEMIS Project</div>
-  <div style="font-weight:bold;">2018 – 2020</div>
+<div class="pi-grid-exp">
+  <div>INL / Principal Investigator</div>
+  <div style="font-weight:bold;">Nov 2020 – Jun 2024</div>
 
-  <div>INL / Marie Curie Research Fellow, 2D Materials and Devices</div>
-  <div style="font-weight:bold;">2018</div>
+  <div>INL / Marie Skłodowska-Curie Fellow</div>
+  <div style="font-weight:bold;">Nov 2018 – Oct 2020</div>
 
   <div>Yonsei University / Research Scientist</div>
   <div style="font-weight:bold;">2014 – 2017</div>
 
-  <div>Italian Institute of Technology / Researcher, Graphene Labs</div>
+  <div>Italian Institute of Technology, Graphene Labs / Researcher</div>
   <div style="font-weight:bold;">2013 – 2014</div>
 
-  <div>ENEA Casaccia Research Centre / Research Fellow</div>
-  <div style="font-weight:bold;">2011 – 2012</div>
-
-  <div>Queensland University of Technology / Postdoctoral Research Fellow</div>
+  <div>ENEA Casaccia Research Centre and Queensland University of Technology / Research Fellow</div>
   <div style="font-weight:bold;">2011 – 2012</div>
 </div>
 
