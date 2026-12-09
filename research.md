@@ -72,7 +72,7 @@ At the device level, we investigate how 2D channels, interfaces, and defects inf
 <hr>
 <img src="images/SENSING AND BIOELECTRONICS WEBSITE.png" alt="Glucose sensing with functionalized graphene field-effect transistors, and printed nanocarbon composites for radial pulse and strain sensing">
 <p>
-We develop graphene field-effect transistor (GFET) platforms and related 2D devices for chemical and biological sensing. Our work links surface chemistry, Debye screening, and device geometry to sensitivity and selectivity, enabling real-time detection of ions, biomolecules, and environmental contaminants. Our graphene field-effect sensors <a href="https://doi.org/10.1021/jacs.5c03552" target="_blank">detected glucose down to 1 aM</a> under the reported test conditions, and we are exploring their use in non-invasive sensing. Microfluidic integration allows controlled delivery of analytes and multiplexed measurements on the same chip.
+We develop graphene field-effect transistor (GFET) platforms and related 2D devices for chemical and biological sensing. Our work links surface chemistry, Debye screening, and device geometry to sensitivity and selectivity, enabling real-time detection of ions, biomolecules, and environmental contaminants. Our graphene field-effect sensors <a href="https://doi.org/10.1021/jacs.5c03552" target="_blank">detected glucose down to 1 aM</a> under the reported test conditions. We are exploring their use in non-invasive sensing. Microfluidic integration allows controlled delivery of analytes and multiplexed measurements on the same chip.
 </p>
 
 <p>
